@@ -1,0 +1,31 @@
+title: Zeitgeist SITREP
+description: Calibrated geopolitical crisis analysis
+author: Robert Walker
+url: "https://rwalkerlewis.github.io/zeitgeist"
+baseurl: "/zeitgeist"
+
+theme: minima
+
+markdown: kramdown
+
+permalink: /:title/
+
+defaults:
+  - scope:
+      path: "_posts"
+      type: posts
+    values:
+      layout: post
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - openclaw/
+  - state.json
+  - sources.json
+  - "*.yaml"
+  - README.md
+  - LICENSE
+  - .env
